@@ -1,0 +1,4 @@
+colorama==0.4.5
+tls_client==0.1.5
+
+requests==2.31.0

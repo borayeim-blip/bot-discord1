@@ -1,0 +1,30 @@
+{
+  "nitro_standard": [
+    {
+      "code": "NITRO-CODE-1",
+      "used": true
+    },
+    {
+      "code": "NITRO-CODE-2",
+      "used": false
+    }
+  ],
+  "nitro_boost": [
+    {
+      "code": "BOOST-CODE-1",
+      "used": false
+    }
+  ],
+  "<Nitro>": [
+    {
+      "code": "<288377>",
+      "used": false
+    }
+  ],
+  "Nitro-1M": [
+    {
+      "code": "CODE123",
+      "used": false
+    }
+  ]
+}
